@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+*.log
+
+# Env (secrets — do not commit)
+.env
+.env.local
+.env.*.local
+server/.env
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

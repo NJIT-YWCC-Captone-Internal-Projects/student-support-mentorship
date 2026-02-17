@@ -1,0 +1,147 @@
+{
+  "siteTitle": "Student Project Resources",
+  "siteSubtitle": "Tutorials and guides for your team",
+  "ticketForm": {
+    "enabled": true,
+    "endpoint": "https://formspree.io/f/mlgwnloq",
+    "useJson": false
+  },
+  "tabs": [
+    { "id": "project-mgmt", "label": "Project management" },
+    { "id": "technical", "label": "Technical help" },
+    { "id": "design", "label": "Design" },
+    { "id": "devops", "label": "DevOps" },
+    { "id": "other", "label": "Other" }
+  ],
+  "categories": [
+    {
+      "id": "github",
+      "tab": "project-mgmt",
+      "name": "Git & GitHub",
+      "description": "Version control, branches, pull requests, and collaboration.",
+      "resources": [
+        { "title": "Getting started with GitHub", "type": "video", "embedUrl": "", "description": "Add your video URL or path in /videos.", "url": "" },
+        { "title": "GitHub Docs", "type": "link", "url": "https://docs.github.com", "description": "Official GitHub documentation." }
+      ]
+    },
+    {
+      "id": "jira",
+      "tab": "project-mgmt",
+      "name": "Jira",
+      "description": "Project boards, issues, sprints, and agile workflow.",
+      "resources": [
+        { "title": "How to use Jira", "type": "video", "embedUrl": "", "description": "Add your Jira tutorial video URL or path here.", "url": "" },
+        { "title": "Atlassian Jira Guide", "type": "link", "url": "https://www.atlassian.com/software/jira/guides", "description": "Official Jira guides and tutorials." }
+      ]
+    },
+    {
+      "id": "agile",
+      "tab": "project-mgmt",
+      "name": "Agile & boards",
+      "description": "Sprints, backlogs, Trello, and general project boards.",
+      "resources": [
+        { "title": "Agile / boards tutorial", "type": "video", "embedUrl": "", "description": "Add a video on agile or Trello here.", "url": "" },
+        { "title": "Trello Guide", "type": "link", "url": "https://support.atlassian.com/trello/", "description": "Trello help and best practices." }
+      ]
+    },
+    {
+      "id": "react",
+      "tab": "technical",
+      "name": "Intro to React",
+      "description": "Components, state, and building UIs with React.",
+      "resources": [
+        { "title": "React intro video", "type": "video", "embedUrl": "", "description": "Add your React intro video here.", "url": "" },
+        { "title": "React docs", "type": "link", "url": "https://react.dev/learn", "description": "Official React Learn section." }
+      ]
+    },
+    {
+      "id": "python",
+      "tab": "technical",
+      "name": "Python basics",
+      "description": "Getting started with Python for your project.",
+      "resources": [
+        { "title": "Python basics video", "type": "video", "embedUrl": "", "description": "Add your Python intro video here.", "url": "" },
+        { "title": "Python.org tutorial", "type": "link", "url": "https://docs.python.org/3/tutorial/", "description": "Official Python tutorial." }
+      ]
+    },
+    {
+      "id": "java",
+      "tab": "technical",
+      "name": "Java basics",
+      "description": "Intro to Java for student projects.",
+      "resources": [
+        { "title": "Java basics video", "type": "video", "embedUrl": "", "description": "Add your Java intro video here.", "url": "" },
+        { "title": "Java tutorials", "type": "link", "url": "https://docs.oracle.com/javase/tutorial/", "description": "Official Java tutorials." }
+      ]
+    },
+    {
+      "id": "figma",
+      "tab": "design",
+      "name": "Figma & prototyping",
+      "description": "Wireframes, mockups, and clickable prototypes.",
+      "resources": [
+        { "title": "Figma intro video", "type": "video", "embedUrl": "", "description": "Add your Figma tutorial here.", "url": "" },
+        { "title": "Figma Learn", "type": "link", "url": "https://help.figma.com/hc/en-us/articles/15023124693143-Get-started-in-Figma", "description": "Figma getting started guide." }
+      ]
+    },
+    {
+      "id": "ui-ux",
+      "tab": "design",
+      "name": "UI / UX basics",
+      "description": "Layout, usability, and user-centered design.",
+      "resources": [
+        { "title": "UI/UX basics video", "type": "video", "embedUrl": "", "description": "Add a short UI/UX intro here.", "url": "" },
+        { "title": "Nielsen Norman Group", "type": "link", "url": "https://www.nngroup.com/articles/", "description": "Evidence-based UX articles and guides." }
+      ]
+    },
+    {
+      "id": "accessibility",
+      "tab": "design",
+      "name": "Accessibility",
+      "description": "Making your product usable for everyone.",
+      "resources": [
+        { "title": "Accessibility intro video", "type": "video", "embedUrl": "", "description": "Add an a11y basics video here.", "url": "" },
+        { "title": "WebAIM", "type": "link", "url": "https://webaim.org/resources/", "description": "Web accessibility guides and checklists." }
+      ]
+    },
+    {
+      "id": "docker",
+      "tab": "devops",
+      "name": "Docker basics",
+      "description": "Containers and running your app the same way everywhere.",
+      "resources": [
+        { "title": "Docker intro video", "type": "video", "embedUrl": "", "description": "Add your Docker basics video here.", "url": "" },
+        { "title": "Docker Get Started", "type": "link", "url": "https://docs.docker.com/get-started/", "description": "Official Docker getting started." }
+      ]
+    },
+    {
+      "id": "cicd",
+      "tab": "devops",
+      "name": "CI/CD",
+      "description": "Automated builds, tests, and deployment.",
+      "resources": [
+        { "title": "CI/CD intro video", "type": "video", "embedUrl": "", "description": "Add a CI/CD or GitHub Actions video here.", "url": "" },
+        { "title": "GitHub Actions docs", "type": "link", "url": "https://docs.github.com/en/actions", "description": "GitHub Actions for workflows and deployment." }
+      ]
+    },
+    {
+      "id": "deployment",
+      "tab": "devops",
+      "name": "Deployment basics",
+      "description": "Hosting and putting your app online.",
+      "resources": [
+        { "title": "Deployment overview video", "type": "video", "embedUrl": "", "description": "Add a short deployment overview here.", "url": "" },
+        { "title": "Vercel", "type": "link", "url": "https://vercel.com/docs", "description": "Deploy frontends and full-stack apps." }
+      ]
+    },
+    {
+      "id": "general",
+      "tab": "other",
+      "name": "General",
+      "description": "Other useful tools and practices for student projects.",
+      "resources": [
+        { "title": "Add more resources", "type": "link", "url": "#", "description": "Edit data/resources.json to add links, videos, and docs." }
+      ]
+    }
+  ]
+}

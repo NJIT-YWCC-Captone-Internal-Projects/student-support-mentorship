@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Project Resources</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,500;0,600;0,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header__container">
+        <div class="header__brand">
+          <h1 class="header__title" id="siteTitle">Student Project Resources</h1>
+          <p class="header__subtitle" id="siteSubtitle">Tutorials and guides for your team</p>
+        </div>
+        <nav class="header__nav">
+          <a class="header__nav-link" href="#resources">Resources</a>
+          <a class="header__nav-link" href="#ticket">Submit a ticket</a>
+          <button type="button" class="header__theme" id="themeToggle" aria-label="Toggle theme">
+            <span class="header__theme-icon header__theme-icon--sun" aria-hidden="true">☀</span>
+            <span class="header__theme-icon header__theme-icon--moon" aria-hidden="true">☽</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="main__container">
+        <section id="resources" class="resources" aria-label="Resources">
+          <div class="tabs" id="tabs" role="tablist" aria-label="Resource sections" hidden></div>
+          <div id="content" class="resources__content"></div>
+        </section>
+
+        <section id="ticket" class="ticket" aria-labelledby="ticket-heading">
+          <div class="ticket__card">
+            <h2 class="ticket__title" id="ticket-heading">Submit a ticket</h2>
+            <p class="ticket__desc">Tell us what resources you need or what issues your team is running into. We’ll use this to add more guides and support.</p>
+            <form class="ticket__form" id="ticketForm" novalidate>
+              <input type="hidden" name="_subject" id="ticketSubject" value="Resource hub ticket">
+              <div class="field">
+                <label class="field__label" for="ticketType">Type</label>
+                <select class="field__input" id="ticketType" name="type" required>
+                  <option value="">Choose one…</option>
+                  <option value="more_resources">We need more resources / tutorials</option>
+                  <option value="team_issue">Team or project issue we’re stuck on</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="field__label" for="ticketDescription">What do you need? <span class="field__required">required</span></label>
+                <textarea class="field__input field__input--textarea" id="ticketDescription" name="description" rows="4" required placeholder="e.g. A short video on branching in Git, or we can’t get our Jira board to show sprint dates…"></textarea>
+                <span class="field__error" id="ticketDescriptionError" role="alert"></span>
+              </div>
+              <div class="field">
+                <label class="field__label" for="ticketTeam">Team or project name <span class="field__optional">optional</span></label>
+                <input type="text" class="field__input" id="ticketTeam" name="team" placeholder="e.g. Team Alpha, Capstone 2025">
+              </div>
+              <div class="field">
+                <label class="field__label" for="ticketEmail">Your email <span class="field__optional">optional</span></label>
+                <input type="email" class="field__input" id="ticketEmail" name="email" placeholder="you@example.com">
+              </div>
+              <div class="ticket__actions">
+                <button type="submit" class="btn btn--primary" id="ticketSubmit">Send ticket</button>
+                <p class="ticket__status" id="ticketStatus" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container">
+        <p class="footer__text">Edit <code>data/resources.json</code> to add or change resources — no build step.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
